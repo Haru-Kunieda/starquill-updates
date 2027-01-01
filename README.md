@@ -5,7 +5,7 @@
 ## Windows：簡単セットアップ
 
 1. [Visual Studio Code](https://code.visualstudio.com/Download)（1.96以上）をインストールします。
-2. [Starquill 1.9.5 Windowsセットアップ](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-Windows-1.9.5-Setup.zip) をダウンロードし、ZIPをすべて展開します。
+2. [Starquill 1.9.6 Windowsセットアップ](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-Windows-1.9.6-Setup.zip) をダウンロードし、ZIPをすべて展開します。
 3. `Setup.cmd` をダブルクリックします。
 4. 自分の執筆フォルダの信頼確認が表示された場合は、内容を確認して選択してください。
 
@@ -14,9 +14,14 @@
 ## macOS：導入
 
 1. [Visual Studio Code](https://code.visualstudio.com/Download) をインストールします。
-2. [Starquill 1.9.5 VSIX](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-1.9.5.vsix) をダウンロードします。
+2. [Starquill 1.9.6 VSIX](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-1.9.6.vsix) をダウンロードします。
 3. コマンドパレット（⌘⇧P）から `Extensions: Install from VSIX...` を実行し、VSIXを選びます。
 4. `Starquill: 執筆環境を作る` を実行して保存先を選択します。次からは左の羽ペンアイコンで前回の執筆室に戻れます。
+
+## 1.9.6
+
+- ライブ版も通常版と共通の品詞解析で色分け。「品詞色」で切り替え可能。ルビ・字下げ・原稿の形式を保持します。
+- 古いカーソル通知や同じ本文の保存通知による誤った同期停止を修正。実際の競合は引き続き入力を保護します。
 
 ## 1.9.5
 
@@ -34,7 +39,7 @@
 - 保存済みの原稿を開いて「ライブ版で執筆」を選択すると、本文に直接ルビが見える編集画面に切り替わります。右クリックでルビを追加・修正・解除できます。
 - 行送りは一般的な書籍を意識した1.7倍。日本語の字下げ、ダッシュ、三点リーダーを整え、英文の半角スペースは通常幅を維持します。
 - 「通常版に戻る」で同じ原稿を編集できます。分岐・新規原稿・書き出し等の既存機能は通常版で利用してください。
-- WindowsでSetup.cmdがブロックされる場合は、[VSIXを直接導入](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-1.9.5.vsix)してください。セキュリティ設定の変更は不要です。
+- WindowsでSetup.cmdがブロックされる場合は、[VSIXを直接導入](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-1.9.6.vsix)してください。セキュリティ設定の変更は不要です。
 
 ## 1.9.2
 
@@ -57,8 +62,8 @@
 
 ## 配布ファイルのSHA-256
 
-- VSIX: `8fd5cc5922168735ecd39fada3cbbd30d2c6301aefee1223a668f591615b3f8a`
-- Windows ZIP: `42c7d733e06efe82be596af81c18403f64a7e83a4af121fbe9fa48e24caf91a3`
+- VSIX: `0f0e64bde536aa828ffcac2a28b37556a4251474c51b767fe201c32b022193ae`
+- Windows ZIP: `6daa15275085f1679fee01242a12524a01cef6a440a78986d6e7152857e30aa5`
 
 [旧版1.8.3](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-1.8.3.vsix)
 
