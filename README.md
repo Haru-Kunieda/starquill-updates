@@ -5,7 +5,7 @@
 ## Windows：簡単セットアップ
 
 1. [Visual Studio Code](https://code.visualstudio.com/Download)（1.96以上）をインストールします。
-2. [Starquill 1.9.1 Windowsセットアップ](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-Windows-1.9.1-Setup.zip) をダウンロードし、ZIPをすべて展開します。
+2. [Starquill 1.9.2 Windowsセットアップ](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-Windows-1.9.2-Setup.zip) をダウンロードし、ZIPをすべて展開します。
 3. `Setup.cmd` をダブルクリックします。
 4. 自分の執筆フォルダの信頼確認が表示された場合は、内容を確認して選択してください。
 
@@ -14,9 +14,15 @@
 ## macOS：導入
 
 1. [Visual Studio Code](https://code.visualstudio.com/Download) をインストールします。
-2. [Starquill 1.9.1 VSIX](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-1.9.1.vsix) をダウンロードします。
+2. [Starquill 1.9.2 VSIX](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-1.9.2.vsix) をダウンロードします。
 3. コマンドパレット（⌘⇧P）から `Extensions: Install from VSIX...` を実行し、VSIXを選びます。
 4. `Starquill: 執筆環境を作る` を実行して保存先を選択します。次からは左の羽ペンアイコンで前回の執筆室に戻れます。
+
+## 1.9.2
+
+- 語を選択して Windows は Ctrl+K → R、Mac は ⌘K → R。読みを入力すると隣のライブプレビューに反映。既存のルビにカーソルを置いて編集・解除できます。
+- 横書きと縦書きのルビプレビュー、Wordのルビ要素・PDF/HTML・印刷プレビューに対応。原稿の表記と文字数の互換性を維持します。
+- Setup.cmdがWindowsのセキュリティ機能でブロックされる場合は、VS Codeから直接VSIXをインストールしてください。セキュリティ機能を無効にする必要はありません。
 
 ## 1.9.1
 
@@ -33,8 +39,8 @@
 
 ## 配布ファイルのSHA-256
 
-- VSIX: `54edcc20d5f5705fe5d342f460e8500b1acb4a8e09fbda8cc81733e4c34bf929`
-- Windows ZIP: `6b746df878bd8d43dd96f3ecf0e2af9c70c34b52e75fb8782e07724d8fded6ef`
+- VSIX: `25aa9d57bdc529ea673700aa2fb756a764e624dd3a85273bae43adea3acc2934`
+- Windows ZIP: `a1ea909aeca158383af787bc17dd8647bf27838906a0bc73500989dd84b82932`
 
 [旧版1.8.3](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-1.8.3.vsix)
 
