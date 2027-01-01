@@ -5,7 +5,7 @@
 ## Windows：簡単セットアップ
 
 1. [Visual Studio Code](https://code.visualstudio.com/Download)（1.96以上）をインストールします。
-2. [Starquill 1.9.7 Windowsセットアップ](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-Windows-1.9.7-Setup.zip) をダウンロードし、ZIPをすべて展開します。
+2. [Starquill 1.9.8 Windowsセットアップ](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-Windows-1.9.8-Setup.zip) をダウンロードし、ZIPをすべて展開します。
 3. `Setup.cmd` をダブルクリックします。
 4. 自分の執筆フォルダの信頼確認が表示された場合は、内容を確認して選択してください。
 
@@ -14,9 +14,15 @@
 ## macOS：導入
 
 1. [Visual Studio Code](https://code.visualstudio.com/Download) をインストールします。
-2. [Starquill 1.9.7 VSIX](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-1.9.7.vsix) をダウンロードします。
+2. [Starquill 1.9.8 VSIX](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-1.9.8.vsix) をダウンロードします。
 3. コマンドパレット（⌘⇧P）から `Extensions: Install from VSIX...` を実行し、VSIXを選びます。
 4. `Starquill: 執筆環境を作る` を実行して保存先を選択します。次からは左の羽ペンアイコンで前回の執筆室に戻れます。
+
+## 1.9.8
+
+- ライブ版の「表示」から横書き、縦書き、原稿用紙を切り替え。縦書きは自由な字数・行数または既存の公募書式を選択できます。
+- 20字×20行の原稿用紙は1枚・4枚（2×2）で表示可能。ページ番号・マス目・ソフト折り返しは原稿本文に含まれません。
+- 同じ原稿ファイルを編集し、ルビと品詞色を維持します。公募の最終提出書式は印刷／書き出しでもご確認ください。
 
 ## 1.9.7
 
@@ -44,7 +50,7 @@
 - 保存済みの原稿を開いて「ライブ版で執筆」を選択すると、本文に直接ルビが見える編集画面に切り替わります。右クリックでルビを追加・修正・解除できます。
 - 行送りは一般的な書籍を意識した1.7倍。日本語の字下げ、ダッシュ、三点リーダーを整え、英文の半角スペースは通常幅を維持します。
 - 「通常版に戻る」で同じ原稿を編集できます。分岐・新規原稿・書き出し等の既存機能は通常版で利用してください。
-- WindowsでSetup.cmdがブロックされる場合は、[VSIXを直接導入](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-1.9.7.vsix)してください。セキュリティ設定の変更は不要です。
+- WindowsでSetup.cmdがブロックされる場合は、[VSIXを直接導入](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-1.9.8.vsix)してください。セキュリティ設定の変更は不要です。
 
 ## 1.9.2
 
@@ -67,8 +73,8 @@
 
 ## 配布ファイルのSHA-256
 
-- VSIX: `f4f7666faf283f161723b3aaf1920b9571cb898ebc85ebacd3619d2de714bc5f`
-- Windows ZIP: `5635fb5af7b172069a4bc533cb6a590a17c4d56098f562e48a33f0ceeda800b6`
+- VSIX: `b4368c74409f5b41c2bd59531810e2fdca82334c566fe5918cfb811161e16012`
+- Windows ZIP: `46abee02394a6b56da563211ccf9fc531499dbf1ee749fbe53232679f6fe5c30`
 
 [旧版1.8.3](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-1.8.3.vsix)
 
