@@ -5,7 +5,7 @@
 ## Windows：簡単セットアップ
 
 1. [Visual Studio Code](https://code.visualstudio.com/Download)（1.96以上）をインストールします。
-2. [Starquill 1.9.6 Windowsセットアップ](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-Windows-1.9.6-Setup.zip) をダウンロードし、ZIPをすべて展開します。
+2. [Starquill 1.9.7 Windowsセットアップ](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-Windows-1.9.7-Setup.zip) をダウンロードし、ZIPをすべて展開します。
 3. `Setup.cmd` をダブルクリックします。
 4. 自分の執筆フォルダの信頼確認が表示された場合は、内容を確認して選択してください。
 
@@ -14,9 +14,14 @@
 ## macOS：導入
 
 1. [Visual Studio Code](https://code.visualstudio.com/Download) をインストールします。
-2. [Starquill 1.9.6 VSIX](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-1.9.6.vsix) をダウンロードします。
+2. [Starquill 1.9.7 VSIX](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-1.9.7.vsix) をダウンロードします。
 3. コマンドパレット（⌘⇧P）から `Extensions: Install from VSIX...` を実行し、VSIXを選びます。
 4. `Starquill: 執筆環境を作る` を実行して保存先を選択します。次からは左の羽ペンアイコンで前回の執筆室に戻れます。
+
+## 1.9.7
+
+- ライブ版を中央の原稿面に配置。28字幅を既定に、24・28・32・36・40字の折り返し幅を選べます。
+- 行送り1.7倍を維持し、狭い画面でも原稿に実際の改行を追加せず折り返します。参考：[日本語電子リーダーの行長研究](https://search.ieice.org/bin/summary.php?abst=j&category=D&id=j99-d_1_23&lang=N&year=2016)、[W3C 日本語組版処理の要件](https://www.w3.org/TR/jlreq/)。
 
 ## 1.9.6
 
@@ -39,7 +44,7 @@
 - 保存済みの原稿を開いて「ライブ版で執筆」を選択すると、本文に直接ルビが見える編集画面に切り替わります。右クリックでルビを追加・修正・解除できます。
 - 行送りは一般的な書籍を意識した1.7倍。日本語の字下げ、ダッシュ、三点リーダーを整え、英文の半角スペースは通常幅を維持します。
 - 「通常版に戻る」で同じ原稿を編集できます。分岐・新規原稿・書き出し等の既存機能は通常版で利用してください。
-- WindowsでSetup.cmdがブロックされる場合は、[VSIXを直接導入](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-1.9.6.vsix)してください。セキュリティ設定の変更は不要です。
+- WindowsでSetup.cmdがブロックされる場合は、[VSIXを直接導入](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-1.9.7.vsix)してください。セキュリティ設定の変更は不要です。
 
 ## 1.9.2
 
@@ -62,8 +67,8 @@
 
 ## 配布ファイルのSHA-256
 
-- VSIX: `0f0e64bde536aa828ffcac2a28b37556a4251474c51b767fe201c32b022193ae`
-- Windows ZIP: `6daa15275085f1679fee01242a12524a01cef6a440a78986d6e7152857e30aa5`
+- VSIX: `f4f7666faf283f161723b3aaf1920b9571cb898ebc85ebacd3619d2de714bc5f`
+- Windows ZIP: `5635fb5af7b172069a4bc533cb6a590a17c4d56098f562e48a33f0ceeda800b6`
 
 [旧版1.8.3](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-1.8.3.vsix)
 
