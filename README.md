@@ -5,7 +5,7 @@
 ## Windows：簡単セットアップ
 
 1. [Visual Studio Code](https://code.visualstudio.com/Download)（1.96以上）をインストールします。
-2. [Starquill 1.9.11 Windowsセットアップ](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-Windows-1.9.11-Setup.zip) をダウンロードし、ZIPをすべて展開します。
+2. [Starquill 1.9.13 Windowsセットアップ](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-Windows-1.9.13-Setup.zip) をダウンロードし、ZIPをすべて展開します。
 3. `Setup.cmd` をダブルクリックします。
 4. 自分の執筆フォルダの信頼確認が表示された場合は、内容を確認して選択してください。
 
@@ -14,9 +14,16 @@
 ## macOS：導入
 
 1. [Visual Studio Code](https://code.visualstudio.com/Download) をインストールします。
-2. [Starquill 1.9.11 VSIX](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-1.9.11.vsix) をダウンロードします。
+2. [Starquill 1.9.13 VSIX](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-1.9.13.vsix) をダウンロードします。
 3. コマンドパレット（⌘⇧P）から `Extensions: Install from VSIX...` を実行し、VSIXを選びます。
 4. `Starquill: 執筆環境を作る` を実行して保存先を選択します。次からは左の羽ペンアイコンで前回の執筆室に戻れます。
+
+## 1.9.13
+
+- プロットボードに作品切替、作品作成、作品名変更を追加しました。同じ書斎内で以前の作品を保管し、いつでも切り替えられます。
+- 既存プロットは「これまでの作品」として引き継ぎ、読み込み・書き出しは選択中の作品に適用します。原稿本文は変更しません。
+- 縦書きと原稿用紙の日本語変換を紙面に直接プレビューし、確定前の文字は保存しません。縦書きの半角2桁数字は縦中横で表示します。
+- 縦書き・原稿用紙のカーソルを文字間の点滅する線に変更。動きを減らす設定では点滅しません。従来のテーマにも対応します。
 
 ## 1.9.11
 
@@ -62,7 +69,7 @@
 - 保存済みの原稿を開いて「ライブ版で執筆」を選択すると、本文に直接ルビが見える編集画面に切り替わります。右クリックでルビを追加・修正・解除できます。
 - 行送りは一般的な書籍を意識した1.7倍。日本語の字下げ、ダッシュ、三点リーダーを整え、英文の半角スペースは通常幅を維持します。
 - 「通常版に戻る」で同じ原稿を編集できます。分岐・新規原稿・書き出し等の既存機能は通常版で利用してください。
-- WindowsでSetup.cmdがブロックされる場合は、[VSIXを直接導入](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-1.9.11.vsix)してください。セキュリティ設定の変更は不要です。
+- WindowsでSetup.cmdがブロックされる場合は、[VSIXを直接導入](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-1.9.13.vsix)してください。セキュリティ設定の変更は不要です。
 
 ## 1.9.2
 
