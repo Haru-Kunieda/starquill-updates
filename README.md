@@ -1,36 +1,40 @@
 # Starquill
 
-日本語の小説を書くための VS Code 拡張機能です。執筆、縦書き、構成ボード、分岐マップを一つの環境で使えます。
+日本語の小説を書くための VS Code 拡張機能です。執筆、プロット、構成ボード、分岐マップ、縦書き、書き出しを一つの環境で使えます。
 
 ## Windows：簡単セットアップ
 
 1. [Visual Studio Code](https://code.visualstudio.com/Download)（1.96以上）をインストールします。
-2. [Starquill 1.8.3 Windowsセットアップ](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-Windows-1.8.3-Setup.zip) をダウンロードし、ZIPをすべて展開します。
+2. [Starquill 1.9.0 Windowsセットアップ](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-Windows-1.9.0-Setup.zip) をダウンロードし、ZIPをすべて展開します。
 3. `Setup.cmd` をダブルクリックします。
 4. 自分の執筆フォルダの信頼確認が表示された場合は、内容を確認して選択してください。
 
-次回からはVS Code左側の羽ペンアイコン（書斎）またはデスクトップの「Starquill 執筆室」を開くだけで、執筆開始画面が表示されます。新規執筆または続きからを選べます。既存の標準執筆フォルダや原稿は保持します。
+次回からはVS Code左側の羽ペンアイコン（書斎）またはデスクトップの「Starquill 執筆室」を開くだけで、執筆開始画面が表示されます。既存の執筆フォルダと原稿は保持します。
 
 ## macOS：導入
 
 1. [Visual Studio Code](https://code.visualstudio.com/Download) をインストールします。
-2. [Starquill 1.8.3 VSIX](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-1.8.3.vsix) をダウンロードします。
-3. VS Codeのコマンドパレット（⌘⇧P）から `Extensions: Install from VSIX...` を実行し、VSIXを選びます。
-4. `Starquill: 執筆環境を作る` を実行して保存先を選択します。次からは左の羽ペンアイコンで前回の執筆室に戻れます。既存の作品があればそのワークスペースを開きます。
+2. [Starquill 1.9.0 VSIX](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-1.9.0.vsix) をダウンロードします。
+3. コマンドパレット（⌘⇧P）から `Extensions: Install from VSIX...` を実行し、VSIXを選びます。
+4. `Starquill: 執筆環境を作る` を実行して保存先を選択します。次からは左の羽ペンアイコンで前回の執筆室に戻れます。
+
+## 1.9.0
+
+- **プロット**：コルクボード風のカードを幕ごとに作成し、場面・転機・伏線・回収・メモを整理できます。原稿を変更しません。
+- **書き出し**：大きな「書き出し」ボタンからWord・PDF・TXT・印刷用HTMLへ。その原稿で採用する正規ルートを1つずつ選び、別案や行き止まりを除外します。
+- **縦書き・印刷**：A4横置き・縦書き・上下左右30mmが初期設定。用紙の向き、字数、行数（縦書きでは列数）、余白、フォント、サイズ、題名・ページ番号を変更でき、プレビューと印刷に対応します。PDFと印刷画面はChromeまたはEdgeが必要です。プリンターを確認して印刷してください。
+- **公募本文用プリセット**：電撃（長編・短編）、MF文庫J、GA文庫、ファンタジア、オーバーラップ、小説すばる、すばる、群像、文藝、永井荷風、ハヤカワSF、横溝正史、日本ミステリー、日本ファンタジーノベルの計15種類。応募条件・受付状況は各公式リンクを確認してください。指定されない余白や書体はアプリの既定値です。表紙、梗概、指定テンプレートが必要な場合は別途用意してください。TXTは文字だけでページ設定は含みません。
+- **原稿の保存**：保存・名前を付けて保存のキーボード操作では原稿フォルダ内に保存。名前付き原稿のコピーは元のファイルや分岐を保持します。書き出し結果は「書き出し」フォルダが初期保存先です。
+- 追加テーマを保持。人物制作は完成まで一時休止。
 
 ## 更新
 
-書斎の「更新」、またはコマンドパレットの `Starquill: 更新を確認` から更新できます。新しいバージョンを起動時にも確認し、署名とSHA-256が一致した場合にのみ更新します。原稿を保存してから更新してください。追加テーマは本体とは別の拡張機能として保持されます。GitHubアカウントは本体の導入・更新には不要です。
-
-## 1.8.3
-
-- 左の羽ペンアイコンから既存の執筆室を別ウィンドウで直接開く機能
-- WindowsとmacOS共通の執筆環境、テーマと設定を維持
-- 人物制作は完成まで一時休止。既存の人物データは保持します。
+書斎の「更新」から更新できます。新しいバージョンを起動時にも確認し、署名とSHA-256が一致した場合にのみ更新します。原稿を保存してから更新してください。追加テーマは本体とは別の拡張機能として保持されます。GitHubアカウントは本体の導入・更新には不要です。
 
 ## 配布ファイルのSHA-256
 
-- VSIX: `32390f8d2260f226f4821dbd86914d3f08400045db97d54914b2faa5e7d72bb4`
-- Windows ZIP: `bc3028c7c20462654c8b347ee647a6d65d67d4d2dea6bbb5ceb5cab5d9e02f04`
+- VSIX: `d71438a5fddcbd80c79b0d8c802afd40906160a9b2408c7eae8b056044fdbfab`
+- Windows ZIP: `74c575d686d94c1b9630a592553c9f9d77f70993b5e88d5ce87ee2d5a9cca9c2`
 
-[旧版1.7.3](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-1.7.3.vsix)
+[旧版1.8.3](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-1.8.3.vsix)
+
