@@ -5,7 +5,7 @@
 ## Windows：簡単セットアップ
 
 1. [Visual Studio Code](https://code.visualstudio.com/Download)（1.96以上）をインストールします。
-2. [Starquill 1.9.10 Windowsセットアップ](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-Windows-1.9.10-Setup.zip) をダウンロードし、ZIPをすべて展開します。
+2. [Starquill 1.9.11 Windowsセットアップ](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-Windows-1.9.11-Setup.zip) をダウンロードし、ZIPをすべて展開します。
 3. `Setup.cmd` をダブルクリックします。
 4. 自分の執筆フォルダの信頼確認が表示された場合は、内容を確認して選択してください。
 
@@ -14,9 +14,15 @@
 ## macOS：導入
 
 1. [Visual Studio Code](https://code.visualstudio.com/Download) をインストールします。
-2. [Starquill 1.9.10 VSIX](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-1.9.10.vsix) をダウンロードします。
+2. [Starquill 1.9.11 VSIX](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-1.9.11.vsix) をダウンロードします。
 3. コマンドパレット（⌘⇧P）から `Extensions: Install from VSIX...` を実行し、VSIXを選びます。
 4. `Starquill: 執筆環境を作る` を実行して保存先を選択します。次からは左の羽ペンアイコンで前回の執筆室に戻れます。
+
+## 1.9.11
+
+- 原稿用紙の入力と固定マス目を分離し、一文字ずつ正方形のマスに配置。Enterで次の列に移動し、空行も保持します。
+- ルビ、選択、取り消し、ページまたぎ、4枚表示を維持し、同じ原稿ファイルに保存します。追加テーマは別管理です。
+- [Genkou Sheet](https://github.com/moha358/genkou_sheet)（moha358、MIT）を参考に、Starquill向けに独自実装しました。
 
 ## 1.9.10
 
@@ -56,7 +62,7 @@
 - 保存済みの原稿を開いて「ライブ版で執筆」を選択すると、本文に直接ルビが見える編集画面に切り替わります。右クリックでルビを追加・修正・解除できます。
 - 行送りは一般的な書籍を意識した1.7倍。日本語の字下げ、ダッシュ、三点リーダーを整え、英文の半角スペースは通常幅を維持します。
 - 「通常版に戻る」で同じ原稿を編集できます。分岐・新規原稿・書き出し等の既存機能は通常版で利用してください。
-- WindowsでSetup.cmdがブロックされる場合は、[VSIXを直接導入](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-1.9.10.vsix)してください。セキュリティ設定の変更は不要です。
+- WindowsでSetup.cmdがブロックされる場合は、[VSIXを直接導入](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-1.9.11.vsix)してください。セキュリティ設定の変更は不要です。
 
 ## 1.9.2
 
@@ -79,8 +85,8 @@
 
 ## 配布ファイルのSHA-256
 
-- VSIX: `64bef5a10d4bc44c6db693c65d7ba7e58a555837a1d37acd34eabb05866c13ef`
-- Windows ZIP: `7189ff249ab276ad37f89acd1b6c8bb793a106a015cf86988be8197a743a0574`
+- VSIX: `d183a697400822eec18333ff50ae82109b198c75ace1c5b6eb15357ab78e7536`
+- Windows ZIP: `457c0750b567864ab903ef7a927fdb959df11280325750d968dac71a4258c6a1`
 
 [旧版1.8.3](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-1.8.3.vsix)
 
