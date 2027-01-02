@@ -5,7 +5,7 @@
 ## Windows：簡単セットアップ
 
 1. [Visual Studio Code](https://code.visualstudio.com/Download)（1.96以上）をインストールします。
-2. [Starquill 1.9.13 Windowsセットアップ](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-Windows-1.9.13-Setup.zip) をダウンロードし、ZIPをすべて展開します。
+2. [Starquill 1.9.14 Windowsセットアップ](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-Windows-1.9.14-Setup.zip) をダウンロードし、ZIPをすべて展開します。
 3. `Setup.cmd` をダブルクリックします。
 4. 自分の執筆フォルダの信頼確認が表示された場合は、内容を確認して選択してください。
 
@@ -14,9 +14,15 @@
 ## macOS：導入
 
 1. [Visual Studio Code](https://code.visualstudio.com/Download) をインストールします。
-2. [Starquill 1.9.13 VSIX](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-1.9.13.vsix) をダウンロードします。
+2. [Starquill 1.9.14 VSIX](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-1.9.14.vsix) をダウンロードします。
 3. コマンドパレット（⌘⇧P）から `Extensions: Install from VSIX...` を実行し、VSIXを選びます。
 4. `Starquill: 執筆環境を作る` を実行して保存先を選択します。次からは左の羽ペンアイコンで前回の執筆室に戻れます。
+
+## 1.9.14
+
+- ライブ版と印刷／書き出しの公募書式にメフィスト賞（A4横・縦書き40字×40行）を追加しました。本文90枚以上かつ5万字以上。応募には公式規定に沿った表紙・PDF・応募フォームのあらすじが必要です。余白・書体の初期値はアプリ独自の設定です。[公式応募規定](https://tree-novel.com/works/episode/760115873d434f0d227fa80bd23e0dfb.html)をご確認ください。
+- ライブ版の用紙余白を「標準」「広め」「さらに広め」から選択でき、初期値は広めです。
+- 「──」ボタンでダッシュを挿入し、縦書きでは2文字をつなげて表示します。列末でダッシュが分断されないようにしました。
 
 ## 1.9.13
 
@@ -69,7 +75,7 @@
 - 保存済みの原稿を開いて「ライブ版で執筆」を選択すると、本文に直接ルビが見える編集画面に切り替わります。右クリックでルビを追加・修正・解除できます。
 - 行送りは一般的な書籍を意識した1.7倍。日本語の字下げ、ダッシュ、三点リーダーを整え、英文の半角スペースは通常幅を維持します。
 - 「通常版に戻る」で同じ原稿を編集できます。分岐・新規原稿・書き出し等の既存機能は通常版で利用してください。
-- WindowsでSetup.cmdがブロックされる場合は、[VSIXを直接導入](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-1.9.13.vsix)してください。セキュリティ設定の変更は不要です。
+- WindowsでSetup.cmdがブロックされる場合は、[VSIXを直接導入](https://github.com/Haru-Kunieda/starquill-updates/raw/main/Starquill-1.9.14.vsix)してください。セキュリティ設定の変更は不要です。
 
 ## 1.9.2
 
